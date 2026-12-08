@@ -1,9 +1,10 @@
 {
   "name": "google_drive_pdf_screenshot",
-  "version": "1.0.0",
-  "description": "",
-  "main": "index.js",
+  "version": "2.0.0",
+  "description": "Capture Google Drive view-only PDF pages as PNG (RID fast path + screenshot fallback)",
+  "main": "capture.mjs",
   "scripts": {
+    "start": "node capture.mjs",
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "keywords": [],
